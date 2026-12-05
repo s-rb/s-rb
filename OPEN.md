@@ -47,8 +47,6 @@
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=bitcoin-wallet&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/BlackFriday-GPTs-Prompts" title="List of free GPTs that doesn't require plus subscription ">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=BlackFriday-GPTs-Prompts&theme=react&border_color=61dafb&border_radius=10"></a>
-<a align="center" href="https://github.com/s-rb/blog-backend" title="Backend appliction for a blog">
-<img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=blog-backend&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/blog-engine" title="Java-based backend for a blog">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=blog-engine&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/brevo-java" title="brevo-java">
@@ -71,8 +69,6 @@
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=ClatScope&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/clipy" title="clipy not cliply">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=clipy&theme=react&border_color=61dafb&border_radius=10"></a>
-<a align="center" href="https://github.com/s-rb/codemark-user-service" title="Backend for user management service">
-<img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=codemark-user-service&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/collect" title="ODK Collect is an Android app for filling out forms. It's been used to collect billions of data points in challenging environments around the world. Contribute and make the world a better place! ✨📋✨">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=collect&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/composio" title="Composio equip's your AI agents & LLMs with 100+ high-quality integrations via function calling">
@@ -255,8 +251,6 @@
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=midarr-server&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/ML_UsdRatePrediction" title="Skillbox Python DataScience Intensive">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=ML_UsdRatePrediction&theme=react&border_color=61dafb&border_radius=10"></a>
-<a align="center" href="https://github.com/s-rb/MobileDimensionTask" title="MobileDimensionTask">
-<img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=MobileDimensionTask&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/nocodb" title="🔥 🔥 🔥 Open Source Airtable Alternative">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=nocodb&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/omni-tools" title="Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!">
@@ -375,8 +369,6 @@
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=UniversalMediaServer&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/useful-java-links" title="A list of useful Java frameworks, libraries, software and hello worlds examples">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=useful-java-links&theme=react&border_color=61dafb&border_radius=10"></a>
-<a align="center" href="https://github.com/s-rb/user-management-app" title="user-management-app">
-<img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=user-management-app&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/v2" title=":test_tube: Personal website built using React!">
 <img align="center" style="margin: 10px" src="https://github-readme-stats.vercel.app/api/pin/?username=s-rb&repo=v2&theme=react&border_color=61dafb&border_radius=10"></a>
 <a align="center" href="https://github.com/s-rb/VideoPokerLatest" title="Video poker game (both command line and GUI).">
