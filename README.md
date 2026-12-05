@@ -1,5 +1,28 @@
 <div style="background-color: black; color: white; padding: 20px; border-radius: 10px;">
 
+<!--
+Резюме и данные сайтов
+======================
+Этот репозиторий - единственный источник данных о резюме.
+Подробности в RESUME-DATA.md, открытые задачи в TODO.md.
+
+Что здесь лежит:
+- _data/cv_data.yml            опыт, образование, сертификаты
+- _data/projects.yml           проекты (ссылки и скриншоты)
+- _data/tech-stack.yml         техстек (иконки)
+- _data/rus/                   русские переводы, пока не используются в UI
+- assets/images/icons/         иконки для tech-stack.yml
+- assets/images/projects/      скриншоты для projects.yml
+- cv/Roman_Surkov_CV.pdf       PDF резюме, генерируется автоматически
+
+Куда это уезжает:
+- site.surkoff.com (Jekyll)  - workflow в s-rb/site скачивает данные при сборке
+- surkoff.com (React)        - npm run fetch-data в s-rb/portfolio-front
+- PDF                        - workflow Generate CV PDF собирает site и печатает CV
+
+Править данные только здесь. В репозиториях сайтов эти файлы перезаписываются.
+-->
+
 <div align="right">
     <a href="https://user-badge.committers.top/kazakhstan/s-rb">
         <img src="https://user-badge.committers.top/kazakhstan/s-rb.svg" alt="Commiters rank"/>

@@ -43,9 +43,18 @@ https://raw.githubusercontent.com/s-rb/s-rb/main/assets/images/icons/<name>.svg
 https://raw.githubusercontent.com/s-rb/s-rb/main/cv/Roman_Surkov_CV.pdf
 ```
 
-## TODO
+## How the PDF is generated
 
-- Generate `cv/Roman_Surkov_CV.pdf` automatically from the data instead of
-  committing a manually printed file.
-- Trigger both site builds from a `push` here via `repository_dispatch`.
-- Wire the Russian data in `_data/rus` into a language switch.
+`.github/workflows/generate-cv.yml` runs on every change to `_data/**` or
+`assets/images/**`, and on demand:
+
+1. downloads `s-rb/site` as a tarball from `codeload.github.com` (no token,
+   no API rate limit);
+2. replaces its `_data` and `assets/images` with the content of this repository;
+3. builds the Jekyll site and prints `/cv` to A4 with Playwright;
+4. commits the result to `cv/Roman_Surkov_CV.pdf` with `[skip ci]`.
+
+Both sites then publish that single file, so the PDF can never diverge from the
+data.
+
+Open tasks are tracked in [TODO.md](TODO.md).
