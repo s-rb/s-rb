@@ -5,6 +5,7 @@ description:
   - "Backend Java Developer delivering high-performance APIs, scalable microservices, and seamless integrations for fintech, banking, and government systems."
   - "Expert in Java 17+ and Spring Boot, focused on clean, maintainable code; skilled in modernizing legacy systems, optimizing performance, and ensuring availability under heavy load. Proficient in testing, CI/CD, and observability to deliver secure, stable, and production-ready releases."
   - "Creator of Jeeker.one — an AI-powered job search assistant demonstrating skills in Java, Spring Boot, and complex system integration."
+  - "Spent 10 years working in the designing of engineering systems, leading design teams, and managing project implementation following graduation in 2009, my strong desire to pursue a career in software development led me to become a Java developer"
   - "Open to relocation or remote opportunities to bring expertise to an international team and contribute to impactful, innovative products."
 
 selected_achievements:
@@ -80,26 +81,63 @@ experience:
 #Developed the backend for a sports federation portal and an application for working with the database of a government electoral system. Implemented full-text search (by vectors) in the PostgreSQL database. Created an approximate search by multiple parameters using the similarity function based on trigrams in the database, with the ability to set arbitrary search accuracy. This simplified data entry by operators about users, user search, and error correction in a large amount of personal data. Additionally, I developed a functionality for mass creation of data records about clients based on uploaded data in text format, after passing quality control that was also done by me
 engineering_experience:
   - period:
-      started: '01.2018'
-      finished: '01.2020'
-    company: "EY / SIBUR / Rostelecom / Sys / Ets"
-    position: Engineering Expert & Team Lead
+      started: '07.2009'
+      finished: '11.2019'
+    company: "Ey / Nipi / Rostelecom / Sys / Ets"
+    position: "Chief project engineer / Lead design engineer / Contractor / Expert"
     description:
       - Led engineering projects for power plants, hydro stations, and spaceport systems.
       - Oversaw construction monitoring, compliance, and team coordination
 #Monitored construction work and equipment delivery for the industrial infrastructure of the Amur Gas Processing Plant project as an expert.
 #Led a design team of 15 members to develop engineering system design documentation for major projects like Bureyskaya HPP and Vostochny Spaceport.
+
+not_relevant_experience:
+  - period:
+      started: '2018'
+      finished: '2019'
+    company: Nipi
+    position: "Expert at reporting and planning department"
+    description: ""
+
+  - period:
+      started: '2017'
+      finished: '2018'
+    company: Rostelecom
+    position: "Contractor at Nizhne-Bureyskaya HPP construction"
+    description: ""
+
+  - period:
+      started: '2015'
+      finished: '2017'
+    company: Ey
+    position: "Contractor at Blagoveschenskaya TPP reconstruction"
+    description: ""
+
+  - period:
+      started: '2013'
+      finished: '2015'
+    company: Sys
+    position: "Chief project engineer"
+    description: ""
+
+  - period:
+      started: '2009'
+      finished: '2013'
+    company: Ets
+    position: "Lead design engineer"
+    description: ""
+
 education:
   - company: "Amur State University"
     additional: "Faculty of Power Engineering"
     qualification: "Specialist Degree – Engineering of Power Plants"
-    date_start: #08.2024
-    date_end:
+    date_start: "08.2004"
+    date_end: "07.2009"
     period: 5y
   - company: "Skillbox"
     qualification: "Java Developer Certificate"
-    date_start:
-    date_end:
+    date_start: "07.2019"
+    date_end: "05.2020"
     period: 1y
 
 certifications:
