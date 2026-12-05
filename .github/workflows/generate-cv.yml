@@ -1,0 +1,97 @@
+name: Generate CV PDF
+
+# Builds the Jekyll site from s-rb/site, renders the CV page into an A4 PDF and
+# commits it back here as cv/Roman_Surkov_CV.pdf. Both sites then publish the
+# same file.
+#
+# No personal access token is needed: the public s-rb/site repository is
+# downloaded through codeload.github.com, which is not subject to the API rate
+# limit, and this repository is written with the default GITHUB_TOKEN.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_data/**.yml"
+      - "assets/images/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "cv-pdf"
+  cancel-in-progress: true
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout resume data
+        uses: actions/checkout@v4
+
+      # The layout lives in the Jekyll site, so take its current master as a
+      # tarball. Codeload serves public repositories without a token.
+      - name: Download site layout
+        run: |
+          set -euo pipefail
+          curl -fsSL -o site.tar.gz \
+            https://codeload.github.com/s-rb/site/tar.gz/refs/heads/master
+          mkdir -p build
+          tar xzf site.tar.gz -C build --strip-components=1
+
+      # Data and assets always come from this repository, so the PDF reflects
+      # the content being committed right now.
+      - name: Overlay current resume data
+        run: |
+          set -euo pipefail
+          rm -rf build/_data
+          cp -R _data build/_data
+          mkdir -p build/assets/images/icons build/assets/images/projects
+          cp -R assets/images/icons/. build/assets/images/icons/
+          cp -R assets/images/projects/. build/assets/images/projects/
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@8575951200e472d5f2d95c625da0c7bec8217c42 # v1.161.0
+        with:
+          ruby-version: "3.2"
+          bundler-cache: false
+
+      - name: Build Jekyll site
+        working-directory: build
+        run: |
+          set -euo pipefail
+          bundle install --quiet
+          bundle exec jekyll build --destination _out
+        env:
+          JEKYLL_ENV: production
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Playwright
+        working-directory: build
+        run: |
+          set -euo pipefail
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Render CV PDF
+        run: |
+          set -euo pipefail
+          node build/scripts/generate-cv-pdf.mjs build/_out cv/Roman_Surkov_CV.pdf
+
+      - name: Commit PDF
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- cv/Roman_Surkov_CV.pdf; then
+            echo "CV PDF is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cv/Roman_Surkov_CV.pdf
+          git commit -m "Обновлён PDF резюме [skip ci]"
+          git push
